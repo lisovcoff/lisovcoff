@@ -2,7 +2,7 @@
 
 # Sergey Inozemtsev
 
-Python Backend Engineer focused on APIs, PostgreSQL, and business integrations. Open to remote roles.
+Python Backend Engineer focused on APIs, PostgreSQL, and business integrations.
 
 </div>
 
